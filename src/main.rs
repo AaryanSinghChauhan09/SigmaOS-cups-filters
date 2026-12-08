@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-cups-filters — CLI over the real CUPS filter engine.
 //!
 //! Commands:
