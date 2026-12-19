@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cups-filters-maintenance
-description: Maintain SigmaOS-cups-filters (system): CUPS Filters
+description: "Maintain SigmaOS-cups-filters (system): CUPS Filters"
 ---
 
 # SigmaOS-cups-filters Maintenance & Parity Skill
