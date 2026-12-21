@@ -4,7 +4,7 @@ CUPS Filters
 
 ## Overview
 
-`SigmaOS-cups-filters` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-cups-filters` — real CUPS filter-chain engine data + runner. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
