@@ -7,7 +7,7 @@ description = "real CUPS filter-chain engine data + runner"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cups-filters"]
 depends_on = []
 
 [maturity]
