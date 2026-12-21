@@ -3,7 +3,7 @@ name = "SigmaOS-cups-filters"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "CUPS Filters"
+description = "SigmaOS-cups-filters — Printing component for SigmaOS."
 upstream = []
 
 [contract]
