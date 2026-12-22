@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CUPS Filters
+- **Description:** real CUPS filter-chain engine data + runner
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cups-filters` · Version `0.1.0` · Kind `printing` · Category `Printing`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

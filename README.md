@@ -1,6 +1,6 @@
 # SigmaOS-cups-filters
 
-- **Description:** SigmaOS-cups-filters — Printing component for SigmaOS.
+- **Description:** real CUPS filter-chain engine data + runner
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~689 non-empty LOC
 - **Tests:** `tests/` present
