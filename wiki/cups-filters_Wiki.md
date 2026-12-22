@@ -4,7 +4,7 @@ CUPS Filters
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-cups-filters`
 - **Maturity:** Implemented
 - **Language:** rust
 
