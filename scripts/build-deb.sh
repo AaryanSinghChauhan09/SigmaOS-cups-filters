@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: real CUPS filter-chain engine data + runner
- real CUPS filter-chain engine data + runner
+ SigmaOS component: real CUPS filter-chain engine data + runner
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
