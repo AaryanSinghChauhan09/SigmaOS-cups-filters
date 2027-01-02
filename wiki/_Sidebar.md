@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [cups-filters_Wiki](cups-filters_Wiki.md) — SigmaOS-cups-filters Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cups-filters — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-cups-filters — Regression Matrix
 - [SIGMAOS-CUPS-FILTERS_Wiki](SIGMAOS-CUPS-FILTERS_Wiki.md) — SigmaOS-SigmaOS-cups-filters Component Wiki
 
