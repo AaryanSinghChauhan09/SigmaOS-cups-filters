@@ -1,0 +1,1 @@
+**SigmaOS-cups-filters** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-cups-filters) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-cups-filters/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
