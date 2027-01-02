@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-cups-filters"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_cups_filters" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-cups-filters" \
         "${STAGE}/usr/bin/sigmaos-cups-filters"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-cups-filters/copyright"
